@@ -303,6 +303,16 @@
   ],
   "pending": [
     {
+      "company": "Luxury Presence",
+      "role": "Head of Product Design",
+      "url": "https://jobs.lever.co/luxurypresence/fec5bab7-05d5-434a-9a13-83a452728217",
+      "salary": "",
+      "notes": "Matches target title (Head of Design / Head of Product Design) and remote preference.",
+      "scrapeGroup": "remote",
+      "scrapeDate": "2026-12-14",
+      "id": "fd81212b-b4d9-41d3-942b-f4de01ffa5e4"
+    },
+    {
       "company": "Vanta",
       "role": "Head of Design",
       "url": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a/application",
