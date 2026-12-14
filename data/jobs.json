@@ -11,7 +11,8 @@
       "url": "https://stripe.com/jobs/listing/creative-director-brand-experiences/8001909",
       "type": "remote",
       "fit": "strong",
-      "scoreRationale": "Comp ceiling ($292K) exceeds target, remote-eligible, and the experiential + systems leadership scope aligns closely with track record. Strong portfolio match on global brand and design org building."
+      "scoreRationale": "Comp ceiling ($292K) exceeds target, remote-eligible, and the experiential + systems leadership scope aligns closely with track record. Strong portfolio match on global brand and design org building.",
+      "id": "015cebf1-a214-5262-8fb9-25bd290ae95a"
     },
     {
       "company": "Linear",
@@ -24,7 +25,8 @@
       "url": "https://linear.app/careers",
       "type": "remote",
       "fit": "strong",
-      "scoreRationale": "Comp in range, fully remote, small team where a strong leader has high leverage. Design-tooling domain is a direct portfolio match."
+      "scoreRationale": "Comp in range, fully remote, small team where a strong leader has high leverage. Design-tooling domain is a direct portfolio match.",
+      "id": "22ce0277-d571-5870-ae26-6b84e0067ff7"
     },
     {
       "company": "Vercel",
@@ -36,7 +38,8 @@
       "aiSummary": "Vercel is a frontend cloud platform for deploying web apps. Senior IC role focused on developer-tools design, design systems, and component work.",
       "url": "https://vercel.com/careers",
       "type": "remote",
-      "fit": "strong"
+      "fit": "strong",
+      "id": "6b881cee-bfbd-574b-b8fd-0f72ee822ce6"
     },
     {
       "company": "Loom",
@@ -49,7 +52,8 @@
       "url": "https://www.loom.com/careers",
       "type": "remote",
       "fit": "strong",
-      "scoreRationale": "Excellent comp, strong scope, remote. Primary concern is acquisition integration risk with Atlassian."
+      "scoreRationale": "Excellent comp, strong scope, remote. Primary concern is acquisition integration risk with Atlassian.",
+      "id": "8ffb5d33-ee0c-55e9-bd8a-c0a8c4b4d3b9"
     },
     {
       "company": "Figma",
@@ -62,7 +66,8 @@
       "url": "https://www.figma.com/careers",
       "type": "remote",
       "fit": "strong",
-      "scoreRationale": "Best-fit role in the pipeline. Domain expertise in design tooling is a direct match. Comp is top of range and scope is exactly right."
+      "scoreRationale": "Best-fit role in the pipeline. Domain expertise in design tooling is a direct match. Comp is top of range and scope is exactly right.",
+      "id": "6e212508-6bc4-5b66-9a92-27e45ff04fd2"
     },
     {
       "company": "Notion",
@@ -74,7 +79,8 @@
       "aiSummary": "Notion is an all-in-one workspace for docs, wikis, and projects. This role owns the design-systems function, including a ground-up rebuild of the token architecture.",
       "url": "https://www.notion.so/careers",
       "type": "remote",
-      "fit": "strong"
+      "fit": "strong",
+      "id": "f05205a9-de35-5029-b6dd-0f4b74ae2d7a"
     },
     {
       "company": "Dropbox",
@@ -86,7 +92,8 @@
       "aiSummary": "Dropbox builds file sync and collaboration tools used by hundreds of millions. High-scope IC role owning the platform design language and cross-product foundations.",
       "url": "https://jobs.dropbox.com",
       "type": "remote",
-      "fit": "good"
+      "fit": "good",
+      "id": "99941ee2-7899-5d0c-8c25-70a6cee2fd91"
     },
     {
       "company": "Shopify",
@@ -98,7 +105,8 @@
       "aiSummary": "Shopify powers online commerce for millions of merchants. This role directs design for the core buyer experience across checkout and post-purchase.",
       "url": "https://www.shopify.com/careers",
       "type": "remote",
-      "fit": "strong"
+      "fit": "strong",
+      "id": "3c46d586-b8ed-5d23-b270-21e426200321"
     }
   ],
   "prospect": [
@@ -110,7 +118,8 @@
       "notes": "Scraped 2026-06-25",
       "url": "https://to.indeed.com/aaqplyxcnfts",
       "isNew": true,
-      "scoreRationale": "Unique role — Substack's model (creator-first, subscription-based) is compelling, and the LLM + engineering-characteristics angle matches current workflow. Comp ($150K–$215K) is below director targets but the scope and product ownership are strong."
+      "scoreRationale": "Unique role — Substack's model (creator-first, subscription-based) is compelling, and the LLM + engineering-characteristics angle matches current workflow. Comp ($150K–$215K) is below director targets but the scope and product ownership are strong.",
+      "id": "88f76c7e-43b4-5875-827b-09105b4b2d69"
     },
     {
       "company": "Anthropic",
@@ -121,7 +130,8 @@
       "aiSummary": "Anthropic is an AI safety company building the Claude family of models. Brand-new remote role building the product design function from near-zero.",
       "url": "https://www.anthropic.com/careers",
       "type": "remote",
-      "scoreRationale": "Top-of-market comp, mission-driven, and the scope of building a design org at an AI lab is a once-in-a-decade opportunity. Strong match on all vectors."
+      "scoreRationale": "Top-of-market comp, mission-driven, and the scope of building a design org at an AI lab is a once-in-a-decade opportunity. Strong match on all vectors.",
+      "id": "a818e82d-e9ca-5dc4-987e-e31e875c22aa"
     },
     {
       "company": "GitHub",
@@ -133,7 +143,8 @@
       "url": "https://github.careers",
       "type": "remote",
       "scoreRationale": "AI-native product context, strong comp, and developer-tools domain are all direct matches. High-leverage role with clear organizational growth path.",
-      "isNew": true
+      "isNew": true,
+      "id": "c38250eb-a389-5f78-9262-6d649cc56ff1"
     },
     {
       "company": "Zillow",
@@ -145,7 +156,8 @@
       "url": "https://to.indeed.com/aa2xyfks8zk4",
       "type": "remote",
       "scoreRationale": "Comp is strong ($169K–$285K), fully remote, and the AI design tooling + systems scope is an exact match. Requires both design sensibility and real code depth — a hybrid IC role with senior org influence. Very high priority.",
-      "isNew": true
+      "isNew": true,
+      "id": "f5c1975f-64a5-5a7f-a290-0157604ba6df"
     },
     {
       "company": "WorkOS",
@@ -157,7 +169,8 @@
       "url": "https://to.indeed.com/aa9fwhzdlg6f",
       "type": "remote",
       "scoreRationale": "Developer infrastructure domain and design systems focus are strong matches. Comp ceiling ($225K) is below director-level targets but the scope, customer base, and Series C momentum make it worth a conversation.",
-      "isNew": true
+      "isNew": true,
+      "id": "82f62be5-48e9-57ff-ac39-92e7e3b56021"
     },
     {
       "company": "Spotify",
@@ -168,7 +181,8 @@
       "aiSummary": "Spotify is the world's largest audio-streaming platform. This role directs design for the creator tools used by 10M+ podcasters and artists across web, mobile, and desktop.",
       "url": "https://www.lifeatspotify.com/jobs",
       "type": "remote",
-      "scoreRationale": "Compelling product domain and strong comp. Consumer-facing product is a slight departure from B2B focus but creator tools have strong DesignOps alignment."
+      "scoreRationale": "Compelling product domain and strong comp. Consumer-facing product is a slight departure from B2B focus but creator tools have strong DesignOps alignment.",
+      "id": "8922b2ab-d891-5d32-bb94-6bbdb3ad1a12"
     },
     {
       "company": "HubSpot",
@@ -180,7 +194,8 @@
       "url": "https://www.hubspot.com/careers",
       "type": "remote",
       "scoreRationale": "Domain fits but comp is below minimum and the matrixed structure historically limits design leadership leverage. Worth tracking but not top priority.",
-      "isNew": true
+      "isNew": true,
+      "id": "02498e26-d09a-5dcc-9935-fb049f8e5abc"
     }
   ],
   "local": [
@@ -193,7 +208,8 @@
       "aiSummary": "Dell builds enterprise hardware and software at global scale. Hybrid principal-level role leading commercial UX within a ~120-person design org.",
       "url": "https://jobs.dell.com",
       "type": "hybrid",
-      "scoreRationale": "Within commute range, comp clears the bar, and enterprise B2B context is a strong fit. Hybrid cadence is workable."
+      "scoreRationale": "Within commute range, comp clears the bar, and enterprise B2B context is a strong fit. Hybrid cadence is workable.",
+      "id": "b3fc4b03-df31-59ca-8381-004927d181aa"
     },
     {
       "company": "Indeed",
@@ -205,7 +221,8 @@
       "url": "https://indeed.com/cmp/Indeed/jobs",
       "type": "hybrid",
       "scoreRationale": "Local hybrid within easy commute, title and comp both strong, and the scale of the job seeker platform is a compelling challenge. DesignOps scope is a direct match.",
-      "isNew": true
+      "isNew": true,
+      "id": "6b90bf8d-78ce-5839-a38d-438783e89407"
     },
     {
       "company": "Microsoft",
@@ -216,7 +233,8 @@
       "aiSummary": "Microsoft's Industry Solutions team ships client-facing AI experiences. Senior IC role designing AI-enabled solutions alongside data scientists, TPMs, and engineers.",
       "url": "https://to.indeed.com/aanzvnngzvpc",
       "type": "hybrid",
-      "scoreRationale": "Real AI design work with enterprise clients, and the broad comp band ($120K–$261K) leaves room to negotiate. Less leadership scope than target roles but strong portfolio value in AI-native project work."
+      "scoreRationale": "Real AI design work with enterprise clients, and the broad comp band ($120K–$261K) leaves room to negotiate. Less leadership scope than target roles but strong portfolio value in AI-native project work.",
+      "id": "e6e7d3a6-f257-518d-adbc-4b382055ba8a"
     }
   ],
   "staffing": [
@@ -229,7 +247,8 @@
       "aiSummary": "Six-month remote contract through Aquent for a Fortune 100 financial-services client. The work is a full design-system overhaul.",
       "url": "https://aquent.com/find-work",
       "type": "contract",
-      "scoreRationale": "Hourly rate ($120–$145/hr ≈ $250–$300K annualized) exceeds FTE targets, remote, and design systems scope is a direct strength. Staffing risk only."
+      "scoreRationale": "Hourly rate ($120–$145/hr ≈ $250–$300K annualized) exceeds FTE targets, remote, and design systems scope is a direct strength. Staffing risk only.",
+      "id": "5c62ebf8-b0b4-5e64-8bc6-2813921784ce"
     },
     {
       "company": "Slalom",
@@ -240,7 +259,8 @@
       "aiSummary": "Slalom is a business and technology consultancy. Permanent Austin-based consulting role leading experience design for healthcare and financial-services clients.",
       "url": "https://www.slalom.com/us/en/careers",
       "type": "contract",
-      "scoreRationale": "Salary and seniority align. Consulting leverages design expertise across clients. Austin office and occasional travel is workable."
+      "scoreRationale": "Salary and seniority align. Consulting leverages design expertise across clients. Austin office and occasional travel is workable.",
+      "id": "4c399ee3-f31e-532c-a721-99dfcc2e00cf"
     }
   ],
   "passed": [
@@ -250,7 +270,8 @@
       "salary": "Not listed",
       "notes": "Passed — AR hardware context is too far from core enterprise/SaaS strengths. Also concerned about layoff trajectory in Reality Labs.",
       "aiSummary": "Meta's Reality Labs builds AR/VR hardware and software. This role manages a design team working on augmented-reality hardware experiences.",
-      "url": "https://metacareers.com/jobs"
+      "url": "https://metacareers.com/jobs",
+      "id": "22c257e7-0528-51fa-94c6-5a2e587ef446"
     },
     {
       "company": "Twitter / X",
@@ -258,7 +279,8 @@
       "salary": "$200,000–$240,000",
       "notes": "Passed — organizational instability and unclear design culture post-acquisition. Role has been reposted 4× in 6 months.",
       "aiSummary": "X (formerly Twitter) is a social platform in post-acquisition rebuild. This role heads product design across the consumer experience.",
-      "url": "https://careers.x.com"
+      "url": "https://careers.x.com",
+      "id": "0de2308d-3009-5cd3-99ac-f9a1d88f79fc"
     },
     {
       "company": "Oracle",
@@ -266,7 +288,8 @@
       "salary": "$155,000–$185,000",
       "notes": "Comp below minimum. Oracle's design culture reputation doesn't match target environment.",
       "aiSummary": "Oracle sells enterprise database and cloud software. This role directs UX design within one of its enterprise application groups.",
-      "url": "https://oracle.com/careers"
+      "url": "https://oracle.com/careers",
+      "id": "6e629492-62ac-5dec-b571-0eb82a60fc6a"
     },
     {
       "company": "Salesforce",
@@ -274,10 +297,21 @@
       "salary": "$175,000–$210,000",
       "notes": "IC role at comp floor. Would revisit for a Director-level opening — strong domain alignment with enterprise AI.",
       "aiSummary": "Salesforce is the dominant enterprise CRM platform. Principal IC role designing Einstein AI features across the product suite.",
-      "url": "https://salesforce.com/careers"
+      "url": "https://salesforce.com/careers",
+      "id": "27fb5b76-9e33-55b8-9750-7c2d908797f8"
     }
   ],
   "pending": [
+    {
+      "company": "Vanta",
+      "role": "Head of Design",
+      "url": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a/application",
+      "salary": "",
+      "notes": "Remote U.S., Full time, leads a ~40-person team (VP level)",
+      "scrapeGroup": "remote",
+      "scrapeDate": "2026-12-14",
+      "id": "7239c770-12d6-4a93-8118-186c66e9b7d6"
+    },
     {
       "company": "Whatnot",
       "role": "Product Designer",
@@ -288,7 +322,8 @@
       "scrapeGroup": "remote",
       "scrapeDate": "2026-06-25",
       "fit": "good",
-      "scoreRationale": "Fast-moving startup with real design leadership (reports to Design leader). Comp ceiling ($235K) is workable. Live commerce is an adjacent market — not enterprise B2B but high complexity and strong portfolio value."
+      "scoreRationale": "Fast-moving startup with real design leadership (reports to Design leader). Comp ceiling ($235K) is workable. Live commerce is an adjacent market — not enterprise B2B but high complexity and strong portfolio value.",
+      "id": "59d4fdde-bfd1-51cf-ab80-bb4d6474d2db"
     },
     {
       "company": "RetailMeNot",
@@ -299,7 +334,8 @@
       "scrapeGroup": "local",
       "scrapeDate": "2026-06-25",
       "fit": "caution",
-      "scoreRationale": "Comp ($110–135K) falls well below target and manager title is a step down. Consumer product context is also a weaker fit than enterprise B2B."
+      "scoreRationale": "Comp ($110–135K) falls well below target and manager title is a step down. Consumer product context is also a weaker fit than enterprise B2B.",
+      "id": "c0888afa-7d35-5c11-8694-99c90cfa95ff"
     }
   ]
 }
