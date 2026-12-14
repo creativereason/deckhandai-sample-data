@@ -310,7 +310,9 @@
       "notes": "Remote position leading strategy, operations, and execution of digital experience design.",
       "scrapeGroup": "remote",
       "scrapeDate": "2026-12-14",
-      "id": "3201579f-36c1-4e1a-8bb3-c4e132c79d01"
+      "id": "3201579f-36c1-4e1a-8bb3-c4e132c79d01",
+      "fit": "strong",
+      "scoreRationale": "The role is a remote Director-level position matching the candidate's target titles and location preferences, focusing on design strategy and leadership."
     },
     {
       "company": "Prophet Security",
@@ -320,7 +322,9 @@
       "notes": "Matches target title (Principal Product Designer).",
       "scrapeGroup": "remote",
       "scrapeDate": "2026-12-14",
-      "id": "96e6e388-8b8b-4eb0-856c-dbf062936bf0"
+      "id": "96e6e388-8b8b-4eb0-856c-dbf062936bf0",
+      "fit": "good",
+      "scoreRationale": "The role matches the candidate's target title and seniority level, though compensation and location details require verification."
     },
     {
       "company": "Tenstorrent",
@@ -330,7 +334,9 @@
       "notes": "Remote, based out of the United States. Matches target title (Director level).",
       "scrapeGroup": "remote",
       "scrapeDate": "2026-12-14",
-      "id": "5851f334-c3ed-465d-a48e-9e794102e23d"
+      "id": "5851f334-c3ed-465d-a48e-9e794102e23d",
+      "fit": "weak",
+      "scoreRationale": "The candidate is a product design leader in software, whereas this Tenstorrent role is a hardware and silicon engineering position."
     },
     {
       "company": "Luxury Presence",
@@ -340,7 +346,9 @@
       "notes": "Matches target title (Head of Design / Head of Product Design) and remote preference.",
       "scrapeGroup": "remote",
       "scrapeDate": "2026-12-14",
-      "id": "fd81212b-b4d9-41d3-942b-f4de01ffa5e4"
+      "id": "fd81212b-b4d9-41d3-942b-f4de01ffa5e4",
+      "fit": "strong",
+      "scoreRationale": "The role perfectly matches the candidate's target titles and remote location preference."
     },
     {
       "company": "Vanta",
@@ -350,7 +358,9 @@
       "notes": "Remote U.S., Full time, leads a ~40-person team (VP level)",
       "scrapeGroup": "remote",
       "scrapeDate": "2026-12-14",
-      "id": "7239c770-12d6-4a93-8118-186c66e9b7d6"
+      "id": "7239c770-12d6-4a93-8118-186c66e9b7d6",
+      "fit": "good",
+      "scoreRationale": "The role matches the candidate's target titles and remote location preference, though leadership of a 40-person team leans toward a VP-level scope which is at the upper bound of their seniority targets."
     },
     {
       "company": "Whatnot",
