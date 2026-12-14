@@ -303,6 +303,16 @@
   ],
   "pending": [
     {
+      "company": "Tenstorrent",
+      "role": "Design Director",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5055856007",
+      "salary": "",
+      "notes": "Remote, based out of the United States. Matches target title (Director level).",
+      "scrapeGroup": "remote",
+      "scrapeDate": "2026-12-14",
+      "id": "5851f334-c3ed-465d-a48e-9e794102e23d"
+    },
+    {
       "company": "Luxury Presence",
       "role": "Head of Product Design",
       "url": "https://jobs.lever.co/luxurypresence/fec5bab7-05d5-434a-9a13-83a452728217",
