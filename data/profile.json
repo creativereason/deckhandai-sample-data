@@ -67,5 +67,22 @@
     "No closing flourish or restatement sentences."
   ],
   "portfolio_url": "https://alexchendesign.com/work",
-  "portfolio_password": "design2026"
+  "portfolio_password": "design2026",
+  "strengthGroups": [
+    {
+      "label": "Strengths",
+      "items": [
+        "Design Systems",
+        "DesignOps",
+        "Enterprise B2B",
+        "AI-powered UX",
+        "Design leadership and team scaling",
+        "Developer tooling",
+        "Cross-functional product strategy"
+      ]
+    }
+  ],
+  "summaryBullets": [
+    "I lead design teams building complex, high-stakes software — enterprise tools, developer platforms, and AI-powered products. I work across the full arc from strategy to shipped component: building design systems, coaching teams, and closing the gap between research and production. I care about craft and operational rigor in equal measure."
+  ]
 }
